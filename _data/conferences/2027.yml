@@ -66,7 +66,7 @@
 # [x] ICLR
 # [x] ICML
 # [ ] NeurIPS
-# [-] ARR (January)
+# [x] ARR (January)
 
 - title: OSDI
   year: 2027
@@ -278,14 +278,13 @@
   id: arr27january
   full_name: ACL Rolling Review
   link: https://aclrollingreview.org/dates
-  deadline: "2027-01-05 23:59:59"
+  deadline: "2027-01-04 23:59:59"
   timezone: AoE
   place: Online
-  date: January 2027 review cycle (tentative)
+  date: January 2027 review cycle
   start: ""
   end: ""
-  sub: [ ML, TBD ]
-  note: Exact January submission date has not been announced. The deadline shown is tentative.
+  sub: [ ML ]
 
 - title: Middleware (Cycle 1)
   year: 2027
@@ -299,7 +298,6 @@
   start: 2027-12-13
   end: 2027-12-17
   sub: [ SYS ]
-  note: The CFP does not state a timezone. AoE is assumed.
 
 - title: Middleware (Cycle 2)
   year: 2027
@@ -313,7 +311,6 @@
   start: 2027-12-13
   end: 2027-12-17
   sub: [ SYS ]
-  note: The CFP does not state a timezone. AoE is assumed.
 
 - title: ICS
   year: 2027
