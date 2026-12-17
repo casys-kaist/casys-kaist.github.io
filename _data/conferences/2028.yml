@@ -1,0 +1,269 @@
+---
+
+- title: SIGMOD (Round 1)
+  year: 2028
+  id: sigmod28r1
+  link: https://2028.sigmod.org/calls/dates/
+  abstract_deadline: "2027-01-10 23:59:59"
+  deadline: "2027-01-17 23:59:59"
+  timezone: AoE
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
+  sub: [ OTHER ]
+
+- title: SIGMOD (Round 2)
+  year: 2028
+  id: sigmod28r2
+  link: https://2028.sigmod.org/calls/dates/
+  abstract_deadline: "2027-04-10 23:59:59"
+  deadline: "2027-04-17 23:59:59"
+  timezone: AoE
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
+  sub: [ OTHER ]
+
+- title: SIGMOD (Round 3)
+  year: 2028
+  id: sigmod28r3
+  link: https://2028.sigmod.org/calls/dates/
+  abstract_deadline: "2027-07-10 23:59:59"
+  deadline: "2027-07-17 23:59:59"
+  timezone: AoE
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
+  sub: [ OTHER ]
+
+- title: SIGMOD (Round 4)
+  year: 2028
+  id: sigmod28r4
+  link: https://2028.sigmod.org/calls/dates/
+  abstract_deadline: "2027-10-10 23:59:59"
+  deadline: "2027-10-17 23:59:59"
+  timezone: AoE
+  place: Seoul, South Korea
+  date: June 17-23, 2028
+  start: 2028-06-17
+  end: 2028-06-23
+  sub: [ OTHER ]
+
+- title: FAST (Spring)
+  year: 2028
+  id: fast28spring
+  link: https://www.usenix.org/conference/fast28/call-for-papers
+  deadline: "2027-03-16 23:59:59"
+  timezone: AoE
+  place: Seattle, WA, USA
+  date: February 28 - March 1, 2028
+  start: 2028-02-28
+  end: 2028-03-01
+  sub: [ SYS ]
+
+- title: NSDI (Spring)
+  year: 2028
+  id: nsdi28spring
+  link: https://www.usenix.org/conference/nsdi28
+  abstract_deadline: "2027-04-16 23:59:59"
+  deadline: "2027-04-23 23:59:59"
+  timezone: America/New_York
+  place: Santa Clara, CA, USA
+  date: May 9-11, 2028
+  start: 2028-05-09
+  end: 2028-05-11
+  sub: [ SYS, TBD ]
+
+- title: EuroSys (Spring)
+  year: 2028
+  id: eurosys28spring
+  link: https://www.eurosys.org/
+  abstract_deadline: "2027-05-07 23:59:59"
+  deadline: "2027-05-14 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: FAST (Fall)
+  year: 2028
+  id: fast28fall
+  link: https://www.usenix.org/conference/fast28/call-for-papers
+  deadline: "2027-09-07 23:59:59"
+  timezone: AoE
+  place: Seattle, WA, USA
+  date: February 28 - March 1, 2028
+  start: 2028-02-28
+  end: 2028-03-01
+  sub: [ SYS ]
+
+- title: NSDI (Fall)
+  year: 2028
+  id: nsdi28fall
+  link: https://www.usenix.org/conference/nsdi28
+  abstract_deadline: "2027-09-10 23:59:59"
+  deadline: "2027-09-17 23:59:59"
+  timezone: America/New_York
+  place: Santa Clara, CA, USA
+  date: May 9-11, 2028
+  start: 2028-05-09
+  end: 2028-05-11
+  sub: [ SYS, TBD ]
+
+- title: EuroSys (Fall)
+  year: 2028
+  id: eurosys28fall
+  link: https://www.eurosys.org/
+  abstract_deadline: "2027-09-17 23:59:59"
+  deadline: "2027-09-24 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: OSDI
+  year: 2028
+  id: osdi28
+  link: https://www.usenix.org/conference/osdi28
+  abstract_deadline: "2027-12-01 17:59:59"
+  deadline: "2027-12-08 17:59:59"
+  timezone: America/New_York
+  place: Seattle, WA, USA
+  date: July 10-12, 2028
+  start: 2028-07-10
+  end: 2028-07-12
+  sub: [ SYS, TBD ]
+
+- title: Middleware (Cycle 1)
+  year: 2028
+  id: middleware28c1
+  link: https://middleware-conf.github.io/
+  abstract_deadline: "2027-11-27 23:59:59"
+  deadline: "2027-12-04 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: ASPLOS (April)
+  year: 2028
+  id: asplos28april
+  link: https://www.asplos-conference.org/
+  deadline: "2027-04-15 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, SYS, TBD ]
+
+- title: ASPLOS (September)
+  year: 2028
+  id: asplos28september
+  link: https://www.asplos-conference.org/
+  deadline: "2027-09-09 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, SYS, TBD ]
+
+- title: MLSys
+  year: 2028
+  id: mlsys28
+  link: https://mlsys.org/
+  deadline: "2027-10-30 21:00:00"
+  timezone: UTC
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, SYS, TBD ]
+
+- title: ISCA
+  year: 2028
+  id: isca28
+  link: https://www.iscaconf.org/
+  abstract_deadline: "2027-11-09 23:59:59"
+  deadline: "2027-11-16 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, TBD ]
+
+- title: HPCA
+  year: 2028
+  id: hpca28
+  link: https://hpca-conf.org/
+  abstract_deadline: "2027-07-24 23:59:59"
+  deadline: "2027-07-31 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, SYS, TBD ]
+
+- title: DATE
+  year: 2028
+  id: date28
+  link: https://www.date-conference.com/
+  abstract_deadline: "2027-09-13 23:59:59"
+  deadline: "2027-09-20 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, TBD ]
+
+- title: DAC
+  year: 2028
+  id: dac28
+  link: https://dac.com/events/dac-2028
+  abstract_deadline: "2027-11-11 17:00:00"
+  deadline: "2027-11-18 17:00:00"
+  timezone: America/Los_Angeles
+  place: San Jose, CA, USA
+  date: June 25-28, 2028
+  start: 2028-06-25
+  end: 2028-06-28
+  sub: [ ARCH, SYS, TBD ]
+
+- title: ICLR
+  year: 2028
+  id: iclr28
+  link: https://iclr.cc/
+  abstract_deadline: "2027-09-18 23:59:59"
+  deadline: "2027-09-25 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ML, TBD ]
+
+- title: CVPR
+  year: 2028
+  id: cvpr28
+  link: https://cvpr.thecvf.com/
+  abstract_deadline: "2027-11-10 23:59:59"
+  deadline: "2027-11-16 23:59:59"
+  timezone: AoE
+  place: San Antonio, TX, USA
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ML, TBD ]

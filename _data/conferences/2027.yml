@@ -33,26 +33,28 @@
 # [ ] EMSOFT
 # [x] NSDI
 # [x] FAST
-# [ ] SoCC
+# [-] SoCC
 # [x] Middleware
+# [-] APSys
+# [-] HotNets
 
 # [Arch-System]
 # [x] MLSYS
 # [x] ASPLOS
 # [ ] SIGMOD
-# [#] VLDB # montly, add if needed
+# [x] VLDB (January) # Add cycles only as needed
 
 # [Arch]
 # [x] ISCA
 # [x] HPCA
 # [-] MICRO
 # [x] ICS
-# [ ] ICCD
+# [-] ICCD
 # [x] ISPASS
-# [ ] IISWC
-# [ ] SC
-# [ ] PACT
-# [ ] ISMM
+# [-] IISWC
+# [x] SC
+# [-] PACT
+# [-] ISMM
 # [x] DAC
 # [x] DATE
 # [ ] CAL
@@ -65,8 +67,11 @@
 # [x] CVPR
 # [x] ICLR
 # [x] ICML
-# [ ] NeurIPS
+# [-] NeurIPS
 # ARR cycles are added only as needed.
+# [-] ICCV
+# [-] EMNLP
+# [-] MLArchSys
 
 - title: OSDI
   year: 2027
@@ -355,20 +360,201 @@
 - title: SOSP
   year: 2027
   id: sosp27
-  link: https://sigops.org/s/conferences/sosp/
+  link: https://sosp.org/
   abstract_deadline: "2027-03-26 23:59:59"
   deadline: "2027-04-01 23:59:59"
   timezone: UTC-12
-  place: TBD
-  date: TBD
+  place: Vancouver, BC, Canada
+  date: November 30 - December 3, 2027
+  start: 2027-11-30
+  end: 2027-12-03
   sub: [ SYS, TBD ]
 
 - title: MICRO
   year: 2027
   id: micro27
   link: https://microarch.org/
+  abstract_deadline: "2027-03-31 23:59:59"
   deadline: "2027-04-07 23:59:59"
   timezone: UTC-4
   place: TBD
   date: TBD
   sub: [ ARCH, SYS, TBD ]
+
+- title: SoCC (Round 1)
+  year: 2027
+  id: socc27r1
+  link: https://acmsocc.org/
+  abstract_deadline: "2027-02-06 23:59:59"
+  deadline: "2027-02-13 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: SoCC (Round 2)
+  year: 2027
+  id: socc27r2
+  link: https://acmsocc.org/
+  abstract_deadline: "2027-07-07 23:59:59"
+  deadline: "2027-07-14 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: HotNets
+  year: 2027
+  id: hotnets27
+  link: https://conferences.sigcomm.org/hotnets/
+  deadline: "2027-07-16 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: APSys
+  year: 2027
+  id: apsys27
+  link: https://ap-sys.org/
+  abstract_deadline: "2027-05-13 23:59:59"
+  deadline: "2027-05-20 23:59:59"
+  timezone: AoE
+  place: Singapore
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: ICCD
+  year: 2027
+  id: iccd27
+  link: https://www.iccd-conf.com/
+  abstract_deadline: "2027-06-03 23:59:59"
+  deadline: "2027-06-10 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, TBD ]
+
+- title: IISWC
+  year: 2027
+  id: iiswc27
+  link: https://iiswc.org/
+  abstract_deadline: "2027-05-14 23:59:59"
+  deadline: "2027-05-21 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ SYS, TBD ]
+
+- title: SC
+  year: 2027
+  id: sc27
+  link: https://sc27.supercomputing.org/all-dates-deadlines/
+  abstract_deadline: "2027-03-25 23:59:59"
+  deadline: "2027-04-01 23:59:59"
+  timezone: AoE
+  place: Denver, CO, USA
+  date: November 14-19, 2027
+  start: 2027-11-14
+  end: 2027-11-19
+  sub: [ ARCH, SYS ]
+
+- title: PACT
+  year: 2027
+  id: pact27
+  link: https://pact2026.github.io/submit/
+  abstract_deadline: "2027-04-23 23:59:59"
+  deadline: "2027-04-30 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, TBD ]
+
+- title: ISMM
+  year: 2027
+  id: ismm27
+  link: https://conf.researchr.org/series/ismm
+  deadline: "2027-04-03 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ARCH, SYS, TBD ]
+
+- title: MLArchSys (Workshop)
+  year: 2027
+  id: mlarchsys27
+  link: https://sites.google.com/view/mlarchsys
+  deadline: "2027-05-09 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ML, ARCH, SYS, TBD ]
+
+- title: NeurIPS
+  year: 2027
+  id: neurips27
+  link: https://neurips.cc/Conferences/FutureMeetings
+  abstract_deadline: "2027-05-04 23:59:59"
+  deadline: "2027-05-06 23:59:59"
+  timezone: AoE
+  place: Europe
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ML, TBD ]
+
+- title: ICCV
+  year: 2027
+  id: iccv27
+  link: https://iccv.thecvf.com/Conferences/2027
+  abstract_deadline: "2027-03-03 23:59:59"
+  deadline: "2027-03-07 23:59:59"
+  timezone: Pacific/Honolulu
+  place: Hong Kong
+  date: October 2-8, 2027
+  start: 2027-10-02
+  end: 2027-10-08
+  sub: [ ML, TBD ]
+
+- title: EMNLP
+  year: 2027
+  id: emnlp27
+  link: https://aclrollingreview.org/dates
+  deadline: "2027-05-25 23:59:59"
+  timezone: AoE
+  place: TBD
+  date: TBD
+  start: ""
+  end: ""
+  sub: [ ML, TBD ]
+
+- title: VLDB (January)
+  year: 2027
+  id: vldb27m01
+  link: https://www.vldb.org/2027/important-dates.html
+  abstract_deadline: "2026-12-25 17:00:00"
+  deadline: "2027-01-01 17:00:00"
+  timezone: America/Los_Angeles
+  place: Athens, Greece
+  date: August 23-27, 2027
+  start: 2027-08-23
+  end: 2027-08-27
+  sub: [ OTHER ]
